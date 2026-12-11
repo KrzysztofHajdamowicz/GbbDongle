@@ -464,7 +464,7 @@ serial = [
 
 [[package]]
 name = "esphome"
-version = "2026.11.1"
+version = "2026.11.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aioesphomeapi" },
@@ -501,9 +501,9 @@ dependencies = [
     { name = "voluptuous" },
     { name = "zeroconf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ba/d7/0538d8fdd480be93041947f9f0b96eeb976e6dd820b4709c5cda5cfbaf58/esphome-2026.11.1.tar.gz", hash = "sha256:fa5fbaa0ef6002206de66acdf36a38fe476f75b71792694ee3daadd44fd29580", size = 6400583, upload-time = "2026-11-25T06:56:12.336Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/90/29/50b84423d74fe11488182dce69779bdff432903fa74c64a3fe5468662dcb/esphome-2026.11.3.tar.gz", hash = "sha256:22b05fa8bd3d566920bb676297b8f585ba373efa82b35eafb9dec57774171f20", size = 6404625, upload-time = "2026-12-10T22:26:52.844Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0f/fc/d7bd318bd7d75a05601f89f0e8599647ef07521da6f996bd5c2908ea6784/esphome-2026.11.1-py3-none-any.whl", hash = "sha256:f9c5b9127d8b36e0e48c178fd779c8c46542e9fbe96e734086dbb3decde0b222", size = 8559737, upload-time = "2026-11-25T06:56:09.483Z" },
+    { url = "https://files.pythonhosted.org/packages/03/f4/625ef26b6784ff5eabc5a898b4c404dcc2246814a11a49eef1f9f1f879a3/esphome-2026.11.3-py3-none-any.whl", hash = "sha256:65eb3cb4d7a0f0908f4c080b89d5c15b2c7a7ef45e246ac3008028fb4a398a7d", size = 8563483, upload-time = "2026-12-10T22:26:49.548Z" },
 ]
 
 [[package]]
@@ -569,7 +569,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "esphome", specifier = "==2026.11.1" }]
+requires-dist = [{ name = "esphome", specifier = "==2026.11.3" }]
 
 [package.metadata.requires-dev]
 dev = [
