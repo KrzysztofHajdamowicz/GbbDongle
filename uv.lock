@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12, <3.14"
 resolution-markers = [
     "python_full_version >= '3.13' and platform_machine == 'arm64' and sys_platform == 'darwin'",
@@ -1037,11 +1037,11 @@ wheels = [
 
 [[package]]
 name = "pymodbus"
-version = "3.16.2"
+version = "3.16.3"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/44/e8/910c866f041769d323df554835965571b054b10e1a3265427d246c4d2ccb/pymodbus-3.16.2.tar.gz", hash = "sha256:64057981fac117ed4b75ea8ef6035369f6ae803247700a5efdf75d76a2be8aef", size = 170282, upload-time = "2026-11-03T12:04:07.347Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a8/47/968782f74b2c7aaaddd36c42d72a91fa820f764fff26444856926af14fb8/pymodbus-3.16.3.tar.gz", hash = "sha256:4f1c36b764304356e13a74732f85175c5f661aceaa25b7e7dd0faa340ac03a15", size = 172217, upload-time = "2026-12-04T21:36:56.093Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/51/d4/ac60401cb41999f375887c8dee0902db0bf9d0f43dc6f8b0695483b7016c/pymodbus-3.16.2-py3-none-any.whl", hash = "sha256:385ad145955a7af15020ee55c266f7a2c6d9af2180d45c3755a56db9a5014078", size = 168896, upload-time = "2026-11-03T12:04:05.255Z" },
+    { url = "https://files.pythonhosted.org/packages/6a/18/f4abca80dcede5cdf23a5d43a57b1c33b3c744b4280be83fd433d820da6a/pymodbus-3.16.3-py3-none-any.whl", hash = "sha256:d749cd0638cc0c61e52f798cbba992725a4597e4a1717ec9776393fdc9b05f8e", size = 169883, upload-time = "2026-12-04T21:36:54.419Z" },
 ]
 
 [[package]]
