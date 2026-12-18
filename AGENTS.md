@@ -230,6 +230,18 @@ release `on_update_available` runs the `auto_install_firmware` script, which
 waits a random 0–5 h (fleet spread) and installs only if
 `update.is_available` still holds (a rolled-back manifest cancels it).
 
+Releases only move forward. The update entity treats any manifest version
+other than the running one as an update, so a manifest pointing at an
+older release downgrades the fleet. Images built with ESPHome ≥ 2026.12
+keep every entity setting under a new preference key: on its first boot such
+an image copies each value from its old key once and leaves the old key in
+place. Images built with ESPHome ≤ 2026.11 (v2.3.1 and older) read only the
+old keys, so a downgrade brings back the settings the device had before its
+first 2026.12 boot (Plant Id and Token, MQTT server, Admin Password, RS485
+settings), and the next upgrade ignores anything changed in between. WiFi
+credentials survive both ways. To withdraw a bad release, tag a new one
+built with the current ESPHome; never redeploy an older tag.
+
 Manifests are **per-board and per-line** — `manifest-<suffix>[-ha].json`
 (ESP Web Tools) and `update-manifest-<suffix>[-ha].json` (OTA), `<suffix>`
 from the `BOARDS` table — because chipFamily alone cannot distinguish the

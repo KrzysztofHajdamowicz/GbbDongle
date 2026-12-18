@@ -58,6 +58,13 @@ deploy can be repeated with
 `gh workflow run pages.yaml -f tag=<tag>` — that publishes to every device
 in the field, so ask Krzysztof before running it.
 
+Only ever deploy the latest tag. Deploying an older tag downgrades every
+device, and a downgrade from an ESPHome ≥ 2026.12 build to an older one
+restores the settings devices had before they first ran 2026.12 (cloud
+credentials and admin password included; see "OTA / web-installer
+manifests" in AGENTS.md). To pull a bad release, prepare a new tag with the
+fix or the revert and let Krzysztof tag it.
+
 ## 4. Downstream
 
 - The support bot's corpus (`../GbbSupportBot`, source `latest-tag:v*`)
