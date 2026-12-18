@@ -253,6 +253,19 @@ release tagged on a commit that a site push had deployed would publish
 nothing. The job then fails unless the live `firmware/update-manifest.json`
 reports the release just built.
 
+**Never roll back by republishing an older release's manifests.** The update
+entity installs whenever the manifest version differs from the running one,
+so devices would downgrade, and a downgrade across ESPHome 2026.12 does not
+keep settings. 2026.12 copies each preference to a new NVS key on first boot
+and leaves the old key in place; firmware built with ESPHome ≤ 2026.11 reads
+only the old keys. A device downgraded to such a release (v2.3.1 or older)
+comes back with the Plant Id/Token, MQTT server, RS485 settings and Admin
+Password it had before its first 2026.12 boot, and loses every change made
+since: a re-pairing, a password rotation. Bench-verified on the Waveshare
+(2026-12-18, Factory v2.3.1 ↔ ESPHome 2026.12.1). To undo a bad release, tag
+a new, higher version with the fix or the revert, built with the current
+esphome pin.
+
 ## Development commands
 
 ```sh
@@ -315,7 +328,8 @@ PRs (`python-toolchain` for uv, `github-actions`) with a 7-day cooldown, and
 green. Green CI only proves that everything **compiles** — an esphome bump
 lands on `main` without any runtime check, so bench-test it (MQTT over TLS,
 a Modbus round trip, live baud change, Factory admin-password rotation, an
-update check) before tagging the next `v*` release. Tagging is the only step
+update check, and on a minor bump an OTA from the last release that keeps
+every setting) before tagging the next `v*` release. Tagging is the only step
 that ships firmware to devices.
 
 ## Skills

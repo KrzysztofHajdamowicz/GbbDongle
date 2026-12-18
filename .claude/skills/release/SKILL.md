@@ -38,7 +38,12 @@ CI is green, so a release often carries an ESPHome version nobody has run.
   4. Factory line: Admin Password rotation (web and OTA) and an empty value
      restoring the default;
   5. an update check against a manifest;
-  6. pairing with a GbbOptimizer code, if `cloud_pairing` changed.
+  6. pairing with a GbbOptimizer code, if `cloud_pairing` changed;
+  7. on an esphome minor bump (2026.x → 2026.y): OTA from the last
+     published Factory image to the new build (stamped with the live
+     manifest's version, or the update entity reinstalls the live image) and
+     check that every setting survives — ESPHome changes how it stores
+     preferences in NVS from time to time.
 - Report what was and was not verified. Don't call a release ready without
   item 1 and 2.
 
@@ -57,6 +62,17 @@ If the Pages job failed after a successful release, read its log first. The
 deploy can be repeated with
 `gh workflow run pages.yaml -f tag=<tag>` — that publishes to every device
 in the field, so ask Krzysztof before running it.
+
+## Rolling back a bad release
+
+Never republish an older tag's manifests (`pages.yaml -f tag=<older tag>`)
+to undo a release: every device would downgrade, and a downgrade from a
+build on ESPHome ≥ 2026.12 to one on ≤ 2026.11 brings back the settings the
+device had before its first 2026.12 boot — old Plant Id/Token, MQTT server,
+Admin Password — and drops everything changed since (see "OTA /
+web-installer manifests" in `AGENTS.md`). Fix forward instead: revert or fix
+on `main`, then Krzysztof tags a new, higher version built with the current
+esphome pin.
 
 ## 4. Downstream
 
