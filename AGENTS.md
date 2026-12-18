@@ -20,11 +20,12 @@ generates it internally.
 | Path | Contents |
 |---|---|
 | `components/gbb_dongle/` | The custom ESPHome external component: Python config schema (`__init__.py`) + C++ implementation |
-| `firmware/common/base.yaml` | Board- and transport-agnostic package: api (keyless encryption), web_server, esphome + web_server OTA, uart skeleton, mqtt placeholder, SNTP time, the `gbb_dongle:` block, all config entities, compiled-in CA certs, `esphome.min_version` |
+| `firmware/common/base.yaml` | Board- and transport-agnostic package: api (keyless encryption), web_server, esphome + web_server OTA, uart skeleton, mqtt placeholder, SNTP time, `debug` heap sensors (Free Heap, Largest Free Block), the `gbb_dongle:` block, all config entities, compiled-in CA certs, `esphome.min_version` |
 | `firmware/common/wifi.yaml` | WiFi connectivity package: `wifi:` + setup AP, `captive_portal:`, `improv_serial:`, WiFi Signal / IP Address entities. Ethernet boards simply don't include it (`ethernet:` conflicts with `wifi:` in ESPHome) |
 | `firmware/common/factory.yaml` | Factory-line overlay: `api: !remove`, digest web auth, the Admin Password entity (rotates web + esphome-OTA password), includes `updates.yaml` and `webui.yaml` |
 | `firmware/common/ha.yaml` | HA-compatible-line overlay: `dashboard_import` pointing at the import target, includes `updates.yaml` and `webui.yaml` |
-| `firmware/common/updates.yaml` | Self-update for the published images only: `http_request` OTA + update entity + the spread auto-install script |
+| `firmware/common/updates.yaml` | Self-update for the published images only: `http_request` OTA + update entity + the spread auto-install script + the `gbb_update_status` component (Update Status text sensor, Check for Updates button) |
+| `components/gbb_update_status/` | Second external component, loaded by `updates.yaml` only: after a failed update check or install it tests the connection to the manifest or image once with `esp_http_client` and reports the failing layer (DNS, TCP, memory for TLS, TLS, HTTP, manifest, download, MD5, flash) as a code the panel translates. ESPHome's update entity only sets an error flag, which this component clears to see each failure |
 | `firmware/common/dev.yaml` | Dev overlay: verbose logging + local component source + `webui.yaml` |
 | `firmware/common/webui.yaml`, `firmware/webui/` | The GbbDongle web panel (`panel.js` + `panel.css`, no build step) compiled into flash via `web_server: js_include/css_include` with `js_url: ""`, replacing the stock UI from oi.esphome.io. See "Web panel" below |
 | `firmware/common/wifi-dev.yaml` | Dev overlay for WiFi boards: joins WiFi from `firmware/secrets.yaml` (gitignored; copy the repo-root `secrets.yaml.example`) |

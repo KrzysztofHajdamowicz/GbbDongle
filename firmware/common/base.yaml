@@ -118,6 +118,10 @@ mqtt:
 
 # Wall clock for the hourly emergency-command check. SNTP (not homeassistant)
 # because the factory line strips the api: block.
+# Feeds the Free Heap / Largest Free Block sensors once a minute.
+debug:
+  update_interval: 60s
+
 time:
   - platform: sntp
     id: sntp_time
@@ -453,6 +457,22 @@ sensor:
     accuracy_decimals: 0
     update_interval: 60s
     lambda: return id(gbb).get_emergency_sets_stored();
+  # Internal RAM (debug reads MALLOC_CAP_INTERNAL): mbedTLS takes its buffers
+  # from there even on PSRAM boards, so these show whether a second TLS
+  # session (update check, pairing) fits next to the cloud link's.
+  - platform: debug
+    free:
+      name: Free Heap
+      web_server:
+        sorting_group_id: grp_system
+        sorting_weight: 40
+      state_topic:
+    block:
+      name: Largest Free Block
+      web_server:
+        sorting_group_id: grp_system
+        sorting_weight: 41
+      state_topic:
 
 text_sensor:
   - platform: template

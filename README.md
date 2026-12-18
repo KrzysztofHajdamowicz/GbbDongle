@@ -132,6 +132,8 @@ use these English names.
 | Cloud Connection | master enable switch |
 | RS485 Baud Rate / Parity | serial parameters, applied live |
 | Persist Emergency Commands | keep the emergency ("last will") command sets from GbbOptimizer across reboots (NVS write on every change); off = RAM only — see [docs/protocol.md](docs/protocol.md) |
+| Update Status / Check for Updates | published images only: why the last update check or install failed (no network, DNS, TCP connection, memory for TLS, TLS, HTTP status, manifest, download, MD5, flash), as `<code>: <detail>`; the button runs a check now |
+| Free Heap / Largest Free Block | internal RAM that is free and its largest contiguous block (ESPHome `debug`, every 60 s); every TLS session (cloud link, update check, pairing) takes its buffers from it |
 | Admin Password | Factory Image only: changes the web-dashboard and OTA-upload password (login stays `admin`); empty restores the default password |
 
 Note: the Plant Token is masked in the web UI but — on the Home

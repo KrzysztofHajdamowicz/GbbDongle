@@ -9,10 +9,15 @@
 # — an adopted device is compiled by the user's ESPHome dashboard and must
 # not overwrite that build with images from our releases.
 
+external_components:
+  - source: ${external_components_source}
+    components: [gbb_update_status]
+
 http_request:
 
 ota:
   - platform: http_request
+    id: ota_http
 
 update:
   - platform: http_request
@@ -45,3 +50,37 @@ script:
             update.is_available: firmware_update
           then:
             - update.perform: firmware_update
+
+# Says why the update entity reads "unknown" or why an install failed:
+# after each failed check or download it tests the connection to the
+# manifest (or the image) once and names the layer that failed. The panel
+# translates the code; the detail is for whoever reads the logs.
+gbb_update_status:
+  id: update_status
+  update_id: firmware_update
+  ota_id: ota_http
+  status_id: update_status_text
+
+text_sensor:
+  - platform: template
+    id: update_status_text
+    name: Update Status
+    web_server:
+      sorting_group_id: grp_system
+      sorting_weight: 21
+    state_topic:
+    icon: mdi:update
+    entity_category: diagnostic
+    update_interval: never
+
+button:
+  - platform: template
+    name: Check for Updates
+    web_server:
+      sorting_group_id: grp_system
+      sorting_weight: 22
+    state_topic:
+    icon: mdi:refresh
+    entity_category: diagnostic
+    on_press:
+      - lambda: id(update_status).check_now();
