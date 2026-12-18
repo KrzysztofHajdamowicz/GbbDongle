@@ -151,6 +151,11 @@ html.gbb body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--f
 .gbb .val { min-width: 0; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
 .gbb .val .unit { color: var(--muted); font-size: 13px; }
 .gbb .msg { font-size: 13px; }
+.gbb .upd { display: grid; gap: 6px; min-width: 0; }
+.gbb .upd-line { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.gbb .upd-hint { color: var(--muted); font-size: 13px; line-height: 1.4; }
+.gbb .upd-tech summary { cursor: pointer; color: var(--accent); font-size: 13px; font-weight: 600; }
+.gbb .upd-tech code { display: block; margin-top: 4px; white-space: pre-wrap; overflow-wrap: anywhere; font-weight: 400; }
 .gbb .msg.ok { color: var(--ok); }
 .gbb .msg.bad { color: var(--err); }
 

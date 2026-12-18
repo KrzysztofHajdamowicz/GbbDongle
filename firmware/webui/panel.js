@@ -99,7 +99,7 @@
       "hero.wait": "Łączenie…", "hero.waitb": "Pobieram stan urządzenia.",
       "st.conn": "Połączono", "st.disc": "Rozłączono", "st.off": "Wyłączono",
       "f.server": "Serwer", "f.params": "Parametry łącza", "f.req": "Obsłużone zapytania", "f.err": "Błędy Modbus",
-      "f.ip": "Adres IP", "f.conn": "Połączenie", "f.version": "Wersja", "f.uptime": "Działa od", "f.update": "Aktualizacje",
+      "f.ip": "Adres IP", "f.conn": "Połączenie", "f.version": "Wersja", "f.uptime": "Działa od", "f.mem": "Pamięć RAM", "f.memh": "Wewnętrzna, potrzebna do połączeń szyfrowanych.", "f.memv": "{f} KB wolne, największy blok {b} KB", "f.update": "Aktualizacje",
       "t.device": "Urządzenie", "eth": "Ethernet (kabel)", "sig.good": "dobry sygnał", "sig.ok": "średni sygnał", "sig.weak": "słaby sygnał",
       "p.h": "Parowanie z GbbOptimizerem", "p.p": "Najprościej: wygeneruj w GbbOptimizerze kod parowania dla swojej instalacji i wklej go tutaj. Dongle sam pobierze Plant Id, token i serwer.",
       "p.code": "Kod parowania", "p.codeh": "Np. J-EEH7-ABCD. Kod jest jednorazowy i ważny krótko.", "p.go": "Połącz",
@@ -136,6 +136,20 @@
       "s.fw": "Oprogramowanie", "s.updh": "Dongle sprawdza co 6 godzin i sam instaluje nowe wersje.",
       "s.latest": "Masz najnowszą wersję", "s.avail": "Dostępna wersja {v}", "s.installing": "Instalowanie…", "s.unknown": "Sprawdzanie…",
       "s.install": "Zainstaluj teraz",
+      "s.check": "Sprawdź teraz", "s.cf": "Nie można sprawdzić aktualizacji", "s.if": "Instalacja nie powiodła się",
+      "s.tech": "Szczegóły techniczne",
+      "u.available": "Dongle zainstaluje ją sam w ciągu kilku godzin. Możesz też zainstalować ją od razu.",
+      "u.network": "Dongle nie ma połączenia z siecią.",
+      "u.dns": "Dongle nie może odnaleźć serwera aktualizacji (DNS). Sprawdź DNS w routerze i filtry typu Pi-hole lub AdGuard.",
+      "u.connect": "Sieć nie przepuszcza połączenia z serwerem aktualizacji (HTTPS, port 443). Sprawdź zaporę i reguły sieci, w której jest dongle.",
+      "u.memory": "Zabrakło pamięci na bezpieczne połączenie z serwerem aktualizacji.",
+      "u.tls": "Nie udało się nawiązać bezpiecznego połączenia z serwerem aktualizacji. Często winna jest zapora, która podmienia certyfikaty.",
+      "u.http": "Serwer aktualizacji odpowiedział błędem. Spróbuj ponownie później.",
+      "u.manifest": "Serwer aktualizacji zwrócił nieprawidłowe dane. Spróbuj ponownie później.",
+      "u.download": "Pobieranie przerwało się w trakcie. Spróbuj zainstalować ponownie.",
+      "u.md5": "Pobrany plik był uszkodzony. Spróbuj zainstalować ponownie.",
+      "u.flash": "Nie udało się zapisać oprogramowania w pamięci dongle'a.",
+      "u.other": "Spróbuj ponownie. Jeśli to się powtarza, napisz do nas na Discordzie i dołącz szczegóły techniczne.",
       "s.pw": "Hasło do panelu", "s.pwp": "Login: `admin`. Po zmianie hasła przeglądarka poprosi o nowe.",
       "s.new": "Nowe hasło", "s.rep": "Powtórz hasło", "s.pwbtn": "Zmień hasło",
       "s.maint": "Konserwacja", "s.rb": "Uruchom ponownie", "s.rbh": "Zastosuje zapisane ustawienia chmury.",
@@ -173,7 +187,7 @@
       "hero.wait": "Connecting…", "hero.waitb": "Loading the device state.",
       "st.conn": "Connected", "st.disc": "Offline", "st.off": "Off",
       "f.server": "Server", "f.params": "Line settings", "f.req": "Requests handled", "f.err": "Modbus errors",
-      "f.ip": "IP address", "f.conn": "Connection", "f.version": "Version", "f.uptime": "Up for", "f.update": "Updates",
+      "f.ip": "IP address", "f.conn": "Connection", "f.version": "Version", "f.uptime": "Up for", "f.mem": "RAM", "f.memh": "Internal, needed for encrypted connections.", "f.memv": "{f} KB free, largest block {b} KB", "f.update": "Updates",
       "t.device": "Device", "eth": "Ethernet (cable)", "sig.good": "good signal", "sig.ok": "fair signal", "sig.weak": "weak signal",
       "p.h": "Pair with GbbOptimizer", "p.p": "The easy way: generate a pairing code for your installation in GbbOptimizer and paste it here. The dongle fetches the Plant Id, token and server by itself.",
       "p.code": "Pairing code", "p.codeh": "e.g. J-EEH7-ABCD. A code works once and only for a short time.", "p.go": "Connect",
@@ -210,6 +224,20 @@
       "s.fw": "Firmware", "s.updh": "The dongle checks every 6 hours and installs new versions by itself.",
       "s.latest": "You have the latest version", "s.avail": "Version {v} is available", "s.installing": "Installing…", "s.unknown": "Checking…",
       "s.install": "Install now",
+      "s.check": "Check now", "s.cf": "Can't check for updates", "s.if": "The update failed to install",
+      "s.tech": "Technical details",
+      "u.available": "The dongle installs it by itself within a few hours. You can also install it right away.",
+      "u.network": "The dongle has no network connection.",
+      "u.dns": "The dongle can't find the update server (DNS). Check the DNS settings in your router and filters such as Pi-hole or AdGuard.",
+      "u.connect": "The network blocks the connection to the update server (HTTPS, port 443). Check the firewall and the rules of the network the dongle is on.",
+      "u.memory": "The dongle ran out of memory for a secure connection to the update server.",
+      "u.tls": "A secure connection to the update server failed. A firewall that replaces certificates is a common cause.",
+      "u.http": "The update server answered with an error. Try again later.",
+      "u.manifest": "The update server sent invalid data. Try again later.",
+      "u.download": "The download broke off. Try installing again.",
+      "u.md5": "The downloaded file was damaged. Try installing again.",
+      "u.flash": "The firmware could not be written to the dongle's memory.",
+      "u.other": "Try again. If it keeps happening, write to us on Discord and include the technical details.",
       "s.pw": "Panel password", "s.pwp": "Login: `admin`. After a change your browser asks for the new password.",
       "s.new": "New password", "s.rep": "Repeat password", "s.pwbtn": "Change password",
       "s.maint": "Maintenance", "s.rb": "Restart", "s.rbh": "Applies saved cloud settings.",
@@ -257,6 +285,8 @@
     req: "sensor/Requests Handled", err: "sensor/Modbus Errors",
     ip: "text_sensor/IP Address", wifiPct: "sensor/WiFi Signal Percent", wifiDb: "sensor/WiFi Signal dB",
     fw: "text_sensor/Firmware Version", update: "update/Firmware", adminPw: "text/Admin Password",
+    updStatus: "text_sensor/Update Status", updCheck: "button/Check for Updates",
+    freeHeap: "sensor/Free Heap", heapBlock: "sensor/Largest Free Block",
     factory: "button/Factory Reset",
     pairCode: "text/Pairing Code", pairStatus: "text_sensor/Pairing Status", pairPlant: "text_sensor/Pairing Plant",
     pairConfirm: "button/Pairing Confirm", pairCancel: "button/Pairing Cancel",
@@ -659,18 +689,59 @@
   {
     const updPill = h("span", { class: "pill" });
     const updBtn = h("button", { class: "btn primary", type: "button", hidden: true, onclick: () => post(ID.update, "install").catch(() => {}) }, T("span", "s.install"));
+    const chkBtn = h("button", { class: "btn", type: "button", hidden: true, onclick: () => post(ID.updCheck, "press").catch(() => {}) }, T("span", "s.check"));
+    const updHint = h("small", { class: "upd-hint", hidden: true });
+    const updCode = h("code");
+    const updTech = h("details", { class: "upd-tech", hidden: true }, T("summary", "s.tech"), updCode);
+    const memText = h("span");
+    const kb = (id) => { const v = ent(id)?.value; return typeof v === "number" && isFinite(v) ? Math.round(v / 1024) : "—"; };
+    const renderMem = () => tx(memText, "f.memv", { f: kb(ID.freeHeap), b: kb(ID.heapBlock) });
+    watch(ID.freeHeap, renderMem);
+    watch(ID.heapBlock, renderMem);
     sections.system.append(card("s.fw", null,
       row(ID.fw, "f.version", null, readout(ID.fw)),
-      row(ID.update, "f.update", "s.updh", [updPill, updBtn]),
-      row(ID.uptime, "f.uptime", null, readout(ID.uptime))));
-    watch(ID.update, (e) => {
-      const s = String(e.state || "").toUpperCase();
-      const avail = s.includes("AVAILABLE");
-      updPill.className = "pill " + (avail ? "warn" : s.includes("INSTALL") ? "warn" : s.includes("NO UPDATE") ? "ok" : "");
-      tx(updPill, avail ? "s.avail" : s.includes("INSTALL") ? "s.installing" : s.includes("NO UPDATE") ? "s.latest" : "s.unknown", { v: e.value || "" });
-      tx(updateText, updPill._tk, { v: e.value || "" });
-      updBtn.hidden = !avail;
-    });
+      row(ID.update, "f.update", "s.updh", h("div", { class: "upd" },
+        h("div", { class: "upd-line" }, updPill, updBtn, chkBtn), updHint, updTech)),
+      row(ID.uptime, "f.uptime", null, readout(ID.uptime)),
+      row(ID.freeHeap, "f.mem", "f.memh", memText)));
+
+    // "Update Status" (gbb_update_status) carries "<code>" or "<code>: <detail>"
+    // and says why a check or an install failed. Without it (older firmware)
+    // the update entity's own state is all there is.
+    const LAYER_HINT = { network: "u.network", dns: "u.dns", connect: "u.connect", memory: "u.memory", tls: "u.tls",
+      http: "u.http", manifest: "u.manifest", download: "u.download", md5: "u.md5", flash: "u.flash" };
+    const renderUpdate = () => {
+      const e = ent(ID.update) || {};
+      const st = String(e.state || "").toUpperCase();
+      const raw = str(ID.updStatus);
+      const cut = raw.indexOf(": ");
+      const code = cut < 0 ? raw : raw.slice(0, cut);
+      const detail = cut < 0 ? "" : raw.slice(cut + 2);
+      const failed = /^(check|install)_failed/.test(code);
+      const avail = code ? code === "available" || code.startsWith("install_failed") && st.includes("AVAILABLE") : st.includes("AVAILABLE");
+      const installing = code ? code === "installing" : st.includes("INSTALL");
+      const latest = code ? code === "up_to_date" : st.includes("NO UPDATE");
+      let key = "s.unknown", cls = "";
+      if (code.startsWith("check_failed")) { key = "s.cf"; cls = "bad"; }
+      else if (code.startsWith("install_failed")) { key = "s.if"; cls = "bad"; }
+      else if (installing) { key = "s.installing"; cls = "warn"; }
+      else if (avail) { key = "s.avail"; cls = "warn"; }
+      else if (latest) { key = "s.latest"; cls = "ok"; }
+      updPill.className = "pill " + cls;
+      tx(updPill, key, { v: e.value || "" });
+      tx(updateText, key, { v: e.value || "" });
+      updBtn.hidden = !avail || installing;
+      chkBtn.hidden = !ent(ID.updCheck) || installing;
+      const layer = failed ? code.replace(/^(check|install)_failed_?/, "") : "";
+      const hintKey = failed ? (LAYER_HINT[layer] || "u.other") : code === "available" ? "u.available" : null;
+      updHint.hidden = !hintKey;
+      if (hintKey) tx(updHint, hintKey);
+      updTech.hidden = !failed;
+      updCode.textContent = raw;
+    };
+    watch(ID.update, renderUpdate);
+    watch(ID.updStatus, renderUpdate);
+    watch(ID.updCheck, renderUpdate);
 
     // Admin password (factory line only).
     const pw1 = h("input", { type: "password", autocomplete: "new-password", id: "pw1", maxlength: "64" });

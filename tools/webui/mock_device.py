@@ -13,6 +13,9 @@ Pairing answers like GbbOptimizer would after a second: a code whose last
 group is 0000 is refused (invalid_code), 4290 is rate-limited, NETW fails on
 the network, BADR gets an unusable answer; any other well-formed code
 returns the installation "Dom" (--pairing-off: firmware without pairing).
+--update-status sets the Update Status text (see
+components/gbb_update_status/update_status.h for the codes); Check for
+Updates shows "checking" for a moment and then that value again.
 
     python3 tools/webui/mock_device.py                # factory line, WiFi
     python3 tools/webui/mock_device.py --ethernet --line ha --unconfigured
@@ -92,10 +95,16 @@ class Device:
             add("sensor", "WiFi Signal dB", 2, -61, "-61 dBm", uom="dBm")
             add("sensor", "WiFi Signal Percent", 2, 78, "78 Signal %", uom="Signal %")
         add("text_sensor", "Firmware Version", 2, args.version)
+        add("sensor", "Free Heap", 2, 162272, "162272 B", uom="B")
+        add("sensor", "Largest Free Block", 2, 110592, "110592 B", uom="B")
         add("button", "Factory Reset", 2, None)
         if args.line in ("factory", "ha"):
             add("update", "Firmware", 1, args.latest, "UPDATE AVAILABLE" if args.latest != args.version else "NO UPDATE",
                 current_version=args.version, title="GbbDongle", summary="", release_url="")
+            self.update_status = args.update_status or (
+                f"available: {args.latest}" if args.latest != args.version else f"up_to_date: {args.version}")
+            add("text_sensor", "Update Status", 2, self.update_status)
+            add("button", "Check for Updates", 2, None)
         if args.line == "factory":
             add("text", "Admin Password", 1, "", "********", min_length=0, max_length=64, pattern="", mode=1)
 
@@ -342,6 +351,9 @@ class Handler(BaseHTTPRequestHandler):
             dev.set(eid, args["option"])
             dev.log("I", "gbb_dongle:147", "RS485: %s baud, parity %s" % (
                 dev.ents["select/RS485 Baud Rate"]["value"], dev.ents["select/RS485 Parity"]["value"]))
+        elif eid == "button/Check for Updates" and action == "press":
+            dev.set("text_sensor/Update Status", "checking")
+            threading.Timer(1.5, dev.set, ("text_sensor/Update Status", dev.update_status)).start()
         elif domain == "button" and action == "press":
             self.reply(200)
             dev.reboot()
@@ -366,6 +378,8 @@ def main():
     ap.add_argument("--pairing-off", action="store_true", help="firmware without pairing (no CA certificate)")
     ap.add_argument("--version", default="2.1.0")
     ap.add_argument("--latest", default="2.1.0", help="version the update entity reports")
+    ap.add_argument("--update-status", default="",
+                    help='Update Status value, e.g. "check_failed_memory: not enough memory for a TLS session"')
     ap.add_argument("--title", default="GbbDongle")
     args = ap.parse_args()
     Handler.dev = Device(args)
