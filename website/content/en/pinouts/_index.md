@@ -2,7 +2,7 @@
 title: "Inverter RS485 pinouts"
 translationKey: pinouts
 weight: 40
-description: "Which port, which pins and how not to read the plug the wrong way round: Deye, Solis, Hoymiles HiT, Felicity T-REX."
+description: "Which port, which pins and how not to read the plug the wrong way round: Deye, Solis, Hoymiles HiT, Felicity T-REX, SolaX X3-NEO-LV."
 menu:
   main:
     name: Pinouts
@@ -72,6 +72,7 @@ socket latch-up, numbered 8…1 from the left. Each brand page says how its sour
 | [Hoymiles HiT]({{< relref "hoymiles" >}}) HIT-(5-20)L-G3 | Meter_2 (RJ45, top row, upside down) | 4 | 5 | 6 | ✅ Hoymiles manual |
 | [Felicity]({{< relref "felicity" >}}) T-REX-10KLP3G01 / 15KLP3G01 | COM (terminal block) | 4 | 3 | – | 🟡 German 10K manual only |
 | [Felicity]({{< relref "felicity" >}}) T-REX HP (e.g. 50KHP3G01) | RS485 (RJ45) | 3 | 4 | – | 🟡 manufacturer table via Solar Assistant |
+| [SolaX]({{< relref "solax" >}}) X3-NEO-LV | COM1 (RJ45, inside) | 4 | 5 | 3 or 6 | ✅ SolaX manual |
 
 Legend: ✅ confirmed in the manufacturer's manual, 🟡 indirect or incomplete source,
 ⚠️ not verified. None of these replaces a look at the port labels on your own unit:
