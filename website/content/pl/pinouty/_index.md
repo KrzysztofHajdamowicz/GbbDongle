@@ -73,9 +73,10 @@ zaznaczamy, jak narysowane jest źródło.
 | [Hoymiles HiT]({{< relref "hoymiles" >}}) HIT-(5-20)L-G3 | Meter_2 (RJ45, górny rząd, odwrócony) | 4 | 5 | 6 | ✅ instrukcja Hoymiles |
 | [Felicity]({{< relref "felicity" >}}) T-REX-10KLP3G01 / 15KLP3G01 | COM (listwa zaciskowa) | 4 | 3 | – | 🟡 tylko instrukcja DE dla 10K |
 | [Felicity]({{< relref "felicity" >}}) T-REX HP (np. 50KHP3G01) | RS485 (RJ45) | 3 | 4 | – | 🟡 tabela producenta przez Solar Assistant |
-| [SolaX]({{< relref "solax" >}}) X3-NEO-LV | COM1 (RJ45, wewnątrz) | 4 | 5 | 3 lub 6 | ✅ instrukcja SolaX |
+| [SolaX]({{< relref "solax" >}}) X3-NEO-LV | COM7 (RJ45, wewnątrz) | 8 | 7 | – | ✅ support SolaX |
+| [SolaX]({{< relref "solax" >}}) X3-NEO-LV (alternatywa) | COM1 (RJ45, wewnątrz) | 4 | 5 | 3 lub 6 | ✅ instrukcja SolaX |
 
-Legenda: ✅ potwierdzone w instrukcji producenta, 🟡 źródło pośrednie albo niepełne,
+Legenda: ✅ potwierdzone przez producenta (instrukcja albo support), 🟡 źródło pośrednie albo niepełne,
 ⚠️ niezweryfikowane. Żaden z tych pinoutów nie zastępuje spojrzenia na opis gniazda w
 Twoim egzemplarzu: producenci zmieniają płyty między rewizjami.
 
