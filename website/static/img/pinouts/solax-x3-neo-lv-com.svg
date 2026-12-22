@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-labelledby="t"><title id="t">SolaX X3-NEO-LV COM1 to COM8 sockets, front view</title>
+<rect width="640" height="300" fill="#ffffff"/>
+<rect x="20" y="34" width="135" height="100" rx="6" fill="#1f2937" stroke="#2563eb" stroke-width="5"/>
+<rect x="30" y="44" width="115" height="80" rx="3" fill="#0b1220"/>
+<rect x="66" y="100" width="43" height="24" fill="#475569"/>
+<rect x="43" y="50" width="5" height="28" fill="#1d4ed8"/>
+<rect x="55" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="67" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="79" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="91" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="103" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="115" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="127" y="50" width="5" height="28" fill="#eab308"/>
+<text x="45.5" y="94" text-anchor="middle" font-size="12" font-weight="800" fill="#93c5fd" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">1</text>
+<text x="87.5" y="25" text-anchor="middle" font-size="15" font-weight="800" fill="#1d4ed8" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">COM1</text>
+<rect x="175" y="34" width="135" height="100" rx="6" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<rect x="185" y="44" width="115" height="80" rx="3" fill="#0b1220"/>
+<rect x="221" y="100" width="43" height="24" fill="#475569"/>
+<rect x="198" y="50" width="5" height="28" fill="#1d4ed8"/>
+<rect x="210" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="222" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="234" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="246" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="258" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="270" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="282" y="50" width="5" height="28" fill="#eab308"/>
+<text x="200.5" y="94" text-anchor="middle" font-size="12" font-weight="800" fill="#93c5fd" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">1</text>
+<text x="242.5" y="25" text-anchor="middle" font-size="15" font-weight="500" fill="#374151" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">COM2</text>
+<rect x="330" y="34" width="135" height="100" rx="6" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<rect x="340" y="44" width="115" height="80" rx="3" fill="#0b1220"/>
+<rect x="376" y="100" width="43" height="24" fill="#475569"/>
+<rect x="353" y="50" width="5" height="28" fill="#1d4ed8"/>
+<rect x="365" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="377" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="389" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="401" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="413" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="425" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="437" y="50" width="5" height="28" fill="#eab308"/>
+<text x="355.5" y="94" text-anchor="middle" font-size="12" font-weight="800" fill="#93c5fd" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">1</text>
+<text x="397.5" y="25" text-anchor="middle" font-size="15" font-weight="500" fill="#374151" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">COM3</text>
+<rect x="485" y="34" width="135" height="100" rx="6" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<rect x="495" y="44" width="115" height="80" rx="3" fill="#0b1220"/>
+<rect x="531" y="100" width="43" height="24" fill="#475569"/>
+<rect x="508" y="50" width="5" height="28" fill="#1d4ed8"/>
+<rect x="520" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="532" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="544" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="556" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="568" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="580" y="50" width="5" height="28" fill="#eab308"/>
+<rect x="592" y="50" width="5" height="28" fill="#eab308"/>
+<text x="510.5" y="94" text-anchor="middle" font-size="12" font-weight="800" fill="#93c5fd" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">1</text>
+<text x="552.5" y="25" text-anchor="middle" font-size="15" font-weight="500" fill="#374151" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">COM4</text>
+<rect x="20" y="174" width="135" height="100" rx="6" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<rect x="30" y="184" width="115" height="80" rx="3" fill="#0b1220"/>
+<rect x="66" y="240" width="43" height="24" fill="#475569"/>
+<rect x="43" y="190" width="5" height="28" fill="#1d4ed8"/>
+<rect x="55" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="67" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="79" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="91" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="103" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="115" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="127" y="190" width="5" height="28" fill="#eab308"/>
+<text x="45.5" y="234" text-anchor="middle" font-size="12" font-weight="800" fill="#93c5fd" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">1</text>
+<text x="87.5" y="296" text-anchor="middle" font-size="15" font-weight="500" fill="#374151" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">COM5</text>
+<rect x="175" y="174" width="135" height="100" rx="6" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<rect x="185" y="184" width="115" height="80" rx="3" fill="#0b1220"/>
+<rect x="221" y="240" width="43" height="24" fill="#475569"/>
+<rect x="198" y="190" width="5" height="28" fill="#1d4ed8"/>
+<rect x="210" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="222" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="234" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="246" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="258" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="270" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="282" y="190" width="5" height="28" fill="#eab308"/>
+<text x="200.5" y="234" text-anchor="middle" font-size="12" font-weight="800" fill="#93c5fd" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">1</text>
+<text x="242.5" y="296" text-anchor="middle" font-size="15" font-weight="500" fill="#374151" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">COM6</text>
+<rect x="330" y="174" width="135" height="100" rx="6" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<rect x="340" y="184" width="115" height="80" rx="3" fill="#0b1220"/>
+<rect x="376" y="240" width="43" height="24" fill="#475569"/>
+<rect x="353" y="190" width="5" height="28" fill="#1d4ed8"/>
+<rect x="365" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="377" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="389" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="401" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="413" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="425" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="437" y="190" width="5" height="28" fill="#eab308"/>
+<text x="355.5" y="234" text-anchor="middle" font-size="12" font-weight="800" fill="#93c5fd" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">1</text>
+<text x="397.5" y="296" text-anchor="middle" font-size="15" font-weight="500" fill="#374151" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">COM7</text>
+<rect x="485" y="174" width="135" height="100" rx="6" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<rect x="495" y="184" width="115" height="80" rx="3" fill="#0b1220"/>
+<rect x="531" y="240" width="43" height="24" fill="#475569"/>
+<rect x="508" y="190" width="5" height="28" fill="#1d4ed8"/>
+<rect x="520" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="532" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="544" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="556" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="568" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="580" y="190" width="5" height="28" fill="#eab308"/>
+<rect x="592" y="190" width="5" height="28" fill="#eab308"/>
+<text x="510.5" y="234" text-anchor="middle" font-size="12" font-weight="800" fill="#93c5fd" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">1</text>
+<text x="552.5" y="296" text-anchor="middle" font-size="15" font-weight="500" fill="#374151" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">COM8</text>
+</svg>

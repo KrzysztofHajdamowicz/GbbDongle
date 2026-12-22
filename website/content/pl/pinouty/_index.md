@@ -2,7 +2,7 @@
 title: "Pinouty RS485 falowników"
 translationKey: pinouts
 weight: 40
-description: "Które gniazdo, które piny i jak nie pomylić strony wtyczki: Deye, Solis, Hoymiles HiT, Felicity T-REX."
+description: "Które gniazdo, które piny i jak nie pomylić strony wtyczki: Deye, Solis, Hoymiles HiT, Felicity T-REX, SolaX X3-NEO-LV."
 menu:
   main:
     name: Pinouty
@@ -73,6 +73,7 @@ zaznaczamy, jak narysowane jest źródło.
 | [Hoymiles HiT]({{< relref "hoymiles" >}}) HIT-(5-20)L-G3 | Meter_2 (RJ45, górny rząd, odwrócony) | 4 | 5 | 6 | ✅ instrukcja Hoymiles |
 | [Felicity]({{< relref "felicity" >}}) T-REX-10KLP3G01 / 15KLP3G01 | COM (listwa zaciskowa) | 4 | 3 | – | 🟡 tylko instrukcja DE dla 10K |
 | [Felicity]({{< relref "felicity" >}}) T-REX HP (np. 50KHP3G01) | RS485 (RJ45) | 3 | 4 | – | 🟡 tabela producenta przez Solar Assistant |
+| [SolaX]({{< relref "solax" >}}) X3-NEO-LV | COM1 (RJ45, wewnątrz) | 4 | 5 | 3 lub 6 | ✅ instrukcja SolaX |
 
 Legenda: ✅ potwierdzone w instrukcji producenta, 🟡 źródło pośrednie albo niepełne,
 ⚠️ niezweryfikowane. Żaden z tych pinoutów nie zastępuje spojrzenia na opis gniazda w

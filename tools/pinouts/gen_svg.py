@@ -206,6 +206,44 @@ def hoymiles_block_svg() -> str:
     return "\n".join(out) + "\n"
 
 
+def solax_block_svg() -> str:
+    """SolaX X3-NEO-LV communication block: 2x4 RJ45 sockets, front view as drawn
+    in the X3-NEO-LV manual (V4.0, 9.1). Every socket has its latch slot at the
+    bottom, so pin 1 is on the left; COM1 (top left) is the one for the dongle."""
+    W, H = 640, 300
+    out = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
+        f'role="img" aria-labelledby="t"><title id="t">SolaX X3-NEO-LV COM1 to COM8 sockets, front view</title>',
+        f'<rect width="{W}" height="{H}" fill="#ffffff"/>',
+    ]
+    for r in range(2):
+        for c in range(4):
+            x = 20 + c * 155
+            y = 34 + r * 140
+            n = 1 + c + 4 * r
+            hl = n == 1
+            out.append(
+                f'<rect x="{x}" y="{y}" width="135" height="100" rx="6" fill="#1f2937" '
+                f'stroke="{"#2563eb" if hl else "#1f2937"}" stroke-width="{5 if hl else 1}"/>'
+            )
+            out.append(f'<rect x="{x + 10}" y="{y + 10}" width="115" height="80" rx="3" fill="#0b1220"/>')
+            out.append(f'<rect x="{x + 46}" y="{y + 66}" width="43" height="24" fill="#475569"/>')
+            for i in range(8):
+                cx = x + 23 + i * 12
+                out.append(f'<rect x="{cx}" y="{y + 16}" width="5" height="28" fill="{"#1d4ed8" if i == 0 else "#eab308"}"/>')
+            out.append(
+                f'<text x="{x + 25.5}" y="{y + 60}" text-anchor="middle" font-size="12" '
+                f'font-weight="800" fill="#93c5fd" {FONT}>1</text>'
+            )
+            ly = y - 9 if r == 0 else y + 100 + 22
+            out.append(
+                f'<text x="{x + 67.5}" y="{ly}" text-anchor="middle" font-size="15" '
+                f'font-weight="{"800" if hl else "500"}" fill="{"#1d4ed8" if hl else "#374151"}" {FONT}>COM{n}</text>'
+            )
+    out.append("</svg>")
+    return "\n".join(out) + "\n"
+
+
 def terminal_svg(cells: list[tuple[str, str]], title: str) -> str:
     """Screw/spring terminal block, positions numbered left to right."""
     n = len(cells)
@@ -350,6 +388,15 @@ DIAGRAMS: dict[str, tuple[str, dict[int, tuple[str, str]]]] = {
             7: ("RY_4", "other"), 8: ("RY_5", "other"),
         },
     ),
+    # SolaX X3-NEO-LV manual V4.0 (2026-07-27), 9.1 and table 9-6 "COM1 terminal"
+    "solax-x3-neo-lv-com1": (
+        "SolaX X3-NEO-LV, COM1 port",
+        {
+            1: ("SHUTDOWN1_IN0", "other"), 2: ("SHUTDOWN1_IN", "other"),
+            3: ("GND-COM", "GND"), 4: ("RED-485A", "A"), 5: ("RED-485B", "B"),
+            6: ("GND-COM", "GND"), **nc(7, 8),
+        },
+    ),
 }
 
 
@@ -364,6 +411,7 @@ def main() -> None:
     files["socket-latch-down.svg"] = socket_svg(False, "RJ45 socket, front view, latch slot at the bottom")
     files["socket-latch-up.svg"] = socket_svg(True, "RJ45 socket, front view, latch slot at the top")
     files["hoymiles-hit-com1.svg"] = hoymiles_block_svg()
+    files["solax-x3-neo-lv-com.svg"] = solax_block_svg()
     # Felicity T-REX-10KLP3G01 user manual (DE, 358-S010004-01), table 4.4-1 COM port
     files["felicity-trex-lp3-com.svg"] = terminal_svg(
         [("RY1_4", "other"), ("RY1_5", "other"), ("485 B3", "B"), ("485 A3", "A"),
