@@ -78,7 +78,7 @@
 <rect x="282" y="190" width="5" height="28" fill="#eab308"/>
 <text x="200.5" y="234" text-anchor="middle" font-size="12" font-weight="800" fill="#93c5fd" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">1</text>
 <text x="242.5" y="296" text-anchor="middle" font-size="15" font-weight="500" fill="#374151" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">COM6</text>
-<rect x="330" y="174" width="135" height="100" rx="6" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
+<rect x="330" y="174" width="135" height="100" rx="6" fill="#1f2937" stroke="#2563eb" stroke-width="5"/>
 <rect x="340" y="184" width="115" height="80" rx="3" fill="#0b1220"/>
 <rect x="376" y="240" width="43" height="24" fill="#475569"/>
 <rect x="353" y="190" width="5" height="28" fill="#1d4ed8"/>
@@ -90,7 +90,7 @@
 <rect x="425" y="190" width="5" height="28" fill="#eab308"/>
 <rect x="437" y="190" width="5" height="28" fill="#eab308"/>
 <text x="355.5" y="234" text-anchor="middle" font-size="12" font-weight="800" fill="#93c5fd" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">1</text>
-<text x="397.5" y="296" text-anchor="middle" font-size="15" font-weight="500" fill="#374151" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">COM7</text>
+<text x="397.5" y="296" text-anchor="middle" font-size="15" font-weight="800" fill="#1d4ed8" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">COM7</text>
 <rect x="485" y="174" width="135" height="100" rx="6" fill="#1f2937" stroke="#1f2937" stroke-width="1"/>
 <rect x="495" y="184" width="115" height="80" rx="3" fill="#0b1220"/>
 <rect x="531" y="240" width="43" height="24" fill="#475569"/>

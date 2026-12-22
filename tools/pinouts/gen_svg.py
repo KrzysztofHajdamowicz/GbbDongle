@@ -209,7 +209,8 @@ def hoymiles_block_svg() -> str:
 def solax_block_svg() -> str:
     """SolaX X3-NEO-LV communication block: 2x4 RJ45 sockets, front view as drawn
     in the X3-NEO-LV manual (V4.0, 9.1). Every socket has its latch slot at the
-    bottom, so pin 1 is on the left; COM1 (top left) is the one for the dongle."""
+    bottom, so pin 1 is on the left. COM7 (SolaX support's choice) and COM1 (the
+    manual's Modbus port) are highlighted."""
     W, H = 640, 300
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
@@ -221,7 +222,7 @@ def solax_block_svg() -> str:
             x = 20 + c * 155
             y = 34 + r * 140
             n = 1 + c + 4 * r
-            hl = n == 1
+            hl = n in (1, 7)
             out.append(
                 f'<rect x="{x}" y="{y}" width="135" height="100" rx="6" fill="#1f2937" '
                 f'stroke="{"#2563eb" if hl else "#1f2937"}" stroke-width="{5 if hl else 1}"/>'
@@ -389,6 +390,16 @@ DIAGRAMS: dict[str, tuple[str, dict[int, tuple[str, str]]]] = {
         },
     ),
     # SolaX X3-NEO-LV manual V4.0 (2026-07-27), 9.1 and table 9-6 "COM1 terminal"
+    # COM7 pins 7/8 as advised by SolaX support (Dec 2026); names from the same
+    # manual, 9.1 and 9.7.1 (pins 7 and 8: Modbus RS-485)
+    "solax-x3-neo-lv-com7": (
+        "SolaX X3-NEO-LV, COM7 port",
+        {
+            1: ("PARALLEL_CANH", "other"), 2: ("PARALLEL_CANL", "other"),
+            3: ("SYC-RX1", "other"), 4: ("SYC-RX2", "other"), 5: ("SYC-RX3", "other"),
+            6: ("GND-COM", "other"), 7: ("RESERVED_485B", "B"), 8: ("RESERVED_485A", "A"),
+        },
+    ),
     "solax-x3-neo-lv-com1": (
         "SolaX X3-NEO-LV, COM1 port",
         {
